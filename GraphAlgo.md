@@ -143,14 +143,28 @@ of the node's neighbors, and then adding their neighbor's and deleting them from
 This method return a list of all the SCC of the graph in a form of list of lists, this method basically uses the connect_component on every node on the graph and saving each SCC in a list, and returning the list of all the SCC's.
 
 ```
-        // Using the connect_component method
+        // Using the connect_components method
         print(graph_algo.connect_components())
 ```
 
 
 
+**plot_graph**
 
+Unlike the rest of the methods in this class, this method is quite simple - this method draws the graph using the matplotlib of python.
+Simply iterating through the nodes of the graph, drawing each node according to it's **location** (in case the node doesn't have location,
+the method gives the node a random location which is **relative** to the other nodes of the graph). Afterwards iterating through the edges of the 
+graph and drawing them connecting the nodes. 
 
+Here is an implementation of this method in a code and it's result afterwards:
+
+```
+        // Using the plot_graph method
+        graph_algo.plot_graph()
+``` 
+The result:
+
+![‏‏plot](https://user-images.githubusercontent.com/74153075/104137440-51156d00-53a5-11eb-8832-c466e50b8d2b.PNG)
 
 
 
