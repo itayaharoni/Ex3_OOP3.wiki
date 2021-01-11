@@ -44,6 +44,7 @@ Here is an actual use of contructing a NodeData object and using some of it meth
 You can think of each NodeData object as a complicated object such as:
 
 ![Node](https://user-images.githubusercontent.com/74153075/104137060-bd42a180-53a2-11eb-807a-d9ebbc1a0ec7.PNG)
+
 In this example the info and tag fields of the node from the code pharagraph weren't initializes so it was set to default values.
 
 Those are all the methods in this class, a very simple class with a few basic methods.
