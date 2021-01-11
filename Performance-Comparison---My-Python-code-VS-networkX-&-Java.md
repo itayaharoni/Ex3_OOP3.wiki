@@ -24,10 +24,13 @@ The tests were implemented on the methods:
 
 * The tests were performed on a laptop with the following specifications:
 
- Intel Core I5-8250U CPU, 1.60~1.80 Ghz.
- 8GB of RAM.
- 256 GB of SSD HardDisk.
- Windows 10 Pro.
+ -Intel Core I5-8250U CPU, 1.60~1.80 Ghz.
+
+ -8GB of RAM.
+
+ -256 GB of SSD HardDisk.
+
+ -Windows 10 Pro.
 
 
 The results:
