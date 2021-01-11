@@ -38,16 +38,16 @@ The tests were implemented on the methods:
 
 ![‏‏Performance Comparison](https://user-images.githubusercontent.com/74153075/104140068-28e33980-53b8-11eb-8d16-0a3e3ffe3445.PNG)
 
-My-Python-Code results:
+**My-Python-Code results:**
 
 ![‏‏PythonMyCode](https://user-images.githubusercontent.com/74153075/104140224-10275380-53b9-11eb-956d-04f02607311e.PNG)
 
-My-Java-Code results:
+**My-Java-Code results:**
 
 ![JavaMyCode](https://user-images.githubusercontent.com/74153075/104140222-0f8ebd00-53b9-11eb-817f-ba7bd728db59.PNG)
 
 
-Python-NetworkX-Library results:
+**Python-NetworkX-Library results:**
 
 ![‏‏NetworkX](https://user-images.githubusercontent.com/74153075/104140225-10bfea00-53b9-11eb-91b6-f9f1038e4e7f.PNG)
 
