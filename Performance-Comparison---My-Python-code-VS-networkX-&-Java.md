@@ -33,7 +33,8 @@ The tests were implemented on the methods:
  -Windows 10 Pro.
 
 
-The results:
+
+**The results:**
 
 ![‏‏Performance Comparison](https://user-images.githubusercontent.com/74153075/104140068-28e33980-53b8-11eb-8d16-0a3e3ffe3445.PNG)
 
