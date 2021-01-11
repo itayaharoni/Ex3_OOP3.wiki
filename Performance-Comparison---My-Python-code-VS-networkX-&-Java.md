@@ -16,9 +16,13 @@ The tests were implemented on the methods:
 
 
 * The connectivity tests weren't performed on the NetworkX library since they simply don't have that function in their arsenal.
+
 ** The tests were performed on the same graphs, the results are the average result performed on arbitrary values of nodes in the graph.
+
 *** The running time results are being displayed in seconds.
+
 ***** The tests were performed on a laptop with the following specifications:
+
 - Intel Core I5-8250U CPU, 1.60~1.80 Ghz.
 - 8GB of RAM.
 - 256 GB of SSD HardDisk.
