@@ -36,6 +36,13 @@ The tests were implemented on the methods:
 
 **The results:**
 
+Graph comparison:
+
+![‏‏GraphComparision](https://user-images.githubusercontent.com/74153075/104310730-d51e4080-54dc-11eb-8c8d-93f886870683.PNG)
+
+
+Detailed in a table:
+
 ![Comparision1](https://user-images.githubusercontent.com/74153075/104309778-5c6ab480-54db-11eb-82c6-f343908c7e78.PNG)
 
 **My-Python-Code results:**
