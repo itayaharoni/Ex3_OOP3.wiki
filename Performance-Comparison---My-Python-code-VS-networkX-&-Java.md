@@ -36,20 +36,19 @@ The tests were implemented on the methods:
 
 **The results:**
 
-![‏‏Performance Comparison](https://user-images.githubusercontent.com/74153075/104140068-28e33980-53b8-11eb-8d16-0a3e3ffe3445.PNG)
+![Comparision1](https://user-images.githubusercontent.com/74153075/104309778-5c6ab480-54db-11eb-82c6-f343908c7e78.PNG)
 
 **My-Python-Code results:**
 
-![‏‏PythonMyCode](https://user-images.githubusercontent.com/74153075/104140224-10275380-53b9-11eb-956d-04f02607311e.PNG)
+![Comparision2](https://user-images.githubusercontent.com/74153075/104309779-5d034b00-54db-11eb-862f-f12a2e7e3118.PNG)
 
 **My-Java-Code results:**
 
-![JavaMyCode](https://user-images.githubusercontent.com/74153075/104140222-0f8ebd00-53b9-11eb-817f-ba7bd728db59.PNG)
-
+![Comparision4](https://user-images.githubusercontent.com/74153075/104309775-5bd21e00-54db-11eb-965e-cf659be164b3.PNG)
 
 **Python-NetworkX-Library results:**
 
-![‏‏NetworkX](https://user-images.githubusercontent.com/74153075/104140225-10bfea00-53b9-11eb-91b6-f9f1038e4e7f.PNG)
+![Comparision3](https://user-images.githubusercontent.com/74153075/104309772-5b398780-54db-11eb-840f-fee3e6150f15.PNG)
 
 **Conclusion**:
 As you can see the best overall performance for the method short_path is the networkX method. But the overall times for all the other methods conclude
